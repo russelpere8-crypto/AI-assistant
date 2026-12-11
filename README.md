@@ -51,5 +51,5 @@ Un second agent IA assure la préparation du briefing quotidien.
 *Projet personnel — Intelligence artificielle, automatisation et intégration de services.*
 ### Agent Superviseur (SUPERVISOR)
 
-![Agent Superviseur](AgentIA n8n.PNG)
+![Agent Superviseur](AgentIA%20n8n.PNG)
 
