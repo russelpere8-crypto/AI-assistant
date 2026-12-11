@@ -49,7 +49,24 @@ Un second agent IA assure la préparation du briefing quotidien.
 Étudiant ingénieur — ESIGELEC
 
 *Projet personnel — Intelligence artificielle, automatisation et intégration de services.*
-### Agent Superviseur (SUPERVISOR)
+### Agent IA 
 
 ![Agent Superviseur](AgentIA%20n8n.PNG)
+
+###Action
+
+![Agent Superviseur](ACTION_AgentIA/test_envoie.jpeg)
+
+![Agent Superviseur](ACTION_AgentIA/consulte_google_calender.jpeg)
+
+![Agent Superviseur](ACTION_AgentIA/envoie_mail.jpeg)
+
+![Agent Superviseur](ACTION_AgentIA/briefing.jpeg)
+
+![Agent Superviseur](ACTION_AgentIA/recherche_web.jpeg)
+
+![Agent Superviseur](ACTION_AgentIA/creation_evenement.jpeg)
+
+
+
 
