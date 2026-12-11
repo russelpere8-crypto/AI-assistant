@@ -1,4 +1,4 @@
-# Projet A — AI Administrative Assistant
+# AI Administrative Assistant
 
 **Agent IA coordinateur administratif développé avec n8n.**
 
@@ -49,5 +49,7 @@ Un second agent IA assure la préparation du briefing quotidien.
 Étudiant ingénieur — ESIGELEC
 
 *Projet personnel — Intelligence artificielle, automatisation et intégration de services.*
+### Agent Superviseur (SUPERVISOR)
 
+![Agent Superviseur](AgentIA n8n.PNG)
 
